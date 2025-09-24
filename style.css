@@ -1,0 +1,28 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+body{
+	background-color: #333;
+}
+.text{
+	color: white;
+	height: 150px;
+	background-color: #2b2323;
+	border-radius: 50%;
+	margin-top: 200px;
+}
+.text.active{
+	color: red;
+	box-shadow: 20px 20px 300px 120px yellow;
+	background: rgba(204, 255, 0, 0.676);
+	border-radius: 50%;
+	margin-top: 200px;
+}
+.newtext{
+	display: inline-block;
+	margin-left: 46%;
+}
+.divbtn{
+	margin-top: 300px;
+}
